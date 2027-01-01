@@ -1,0 +1,10 @@
+*
+!.gitignore
+!frameproof.py
+!demo_art.py
+!test_frameproof.py
+!README.md
+!README.ru.md
+!CONTRIBUTING.md
+!overview.png
+!LICENSE
