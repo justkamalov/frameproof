@@ -2,6 +2,8 @@
 
 [По-русски](README.ru.md) · Version 0.1.0 · [MIT license](LICENSE)
 
+**Use Frameproof in Codex** · [Install the desktop plugin](https://github.com/justkamalov/codex-plugins#frameproof) from the [Callweft & Frameproof catalog](https://github.com/justkamalov/codex-plugins).
+
 **Did an overlay cover your captions? Which frame should you check?**
 Give Frameproof the original video and the edit. Pick a rectangle around the caption. Frameproof compares that area on every frame and points you to the biggest change.
 
